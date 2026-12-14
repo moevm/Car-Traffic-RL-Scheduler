@@ -1,5 +1,5 @@
 import gymnasium as gym
-import traci
+import libsumo as traci
 import numpy as np
 
 from typing import Any, SupportsFloat
@@ -351,9 +351,8 @@ class TrafficLightsDynamicEnv(gym.Env):
         self.__global_step += 1
         self.__transport_generator.clean_vehicles_data()
         if self.__global_step in self.__schedule:
-            self.__route_generator.make_routes(self.__schedule[self.__global_step])
-            last_target_nodes_data = self.__route_generator.get_last_target_nodes_data()
-            self.__transport_generator.generate_transport(last_target_nodes_data)
+            routes = self.__route_generator.make_routes(self.__schedule[self.__global_step])
+            self.__transport_generator.generate_transport(routes)
 
     def get_action_mask(self, i_window: int) -> np.ndarray:
         action_mask = np.array([0] * self.__group_size, dtype=np.uint8)

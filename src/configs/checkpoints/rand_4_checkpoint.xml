@@ -1,161 +1,285 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<!-- generated on 2025-05-16 13:12:45 by Eclipse SUMO sumo Version 1.22.0
+<!-- generated on 2026-12-14T18:04:48.147291+03:00 by Eclipse SUMO sumo 1.29.0
 <sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
 
     <input>
-        <net-file value="configs/evaluating_configs/actuated_tls/rand_4.net.xml"/>
+        <net-file value="configs/static_tls/cycle_time_45/rand_4.net.xml"/>
     </input>
 
     <traci_server>
-        <remote-port value="37091"/>
+        <remote-port value="42627"/>
     </traci_server>
 
 </sumoConfiguration>
 -->
 
-<snapshot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/state_file.xsd" version="1.22.0" time="200.00" type="micro">
-    <route id="0" state="1" edges="-114 -104 -79 -59 -30 -23 -11 3 27 44 65"/>
-    <route id="1" state="1" edges="-15 11 23 30"/>
-    <route id="10" state="1" edges="-114 -104 -79 -59 -30 -23"/>
-    <route id="11" state="1" edges="-15 3 27 38 63"/>
-    <route id="12" state="1" edges="-5 11 23 30 51 77"/>
-    <route id="13" state="1" edges="-63 -38 -27 -3 11 23 30 51 77 102"/>
-    <route id="14" state="1" edges="-65 -44 38 63"/>
-    <route id="15" state="1" edges="-15 3 27 44 65"/>
-    <route id="16" state="1" edges="-114 -104 -79"/>
-    <route id="17" state="1" edges="-5"/>
-    <route id="18" state="1" edges="-63 -38 -27"/>
-    <route id="19" state="1" edges="-65 -44"/>
-    <route id="2" state="1" edges="-5 11 23"/>
-    <route id="20" state="1" edges="-114 -104 -79 -59 -30 -23 -11 3 27"/>
-    <route id="21" state="1" edges="-15 11 23 30 59 79 104 114"/>
-    <route id="22" state="1" edges="-63 -38 -27 -3 11 23"/>
-    <route id="23" state="1" edges="-65 -44 -27 -3 11 23"/>
-    <route id="24" state="1" edges="-5 11 23"/>
-    <route id="25" state="1" edges="-114 -104 -79 -59 -30 -23 -11 3 27 38 63"/>
-    <route id="26" state="1" edges="-15 11 23 30 59 79 106"/>
-    <route id="27" state="1" edges="-5 11 23 30 51"/>
-    <route id="28" state="1" edges="-63 -38 -27 -3 11 23 30 59 79 104"/>
-    <route id="29" state="1" edges="-65 -44 -27"/>
-    <route id="3" state="1" edges="-63 -38"/>
-    <route id="30" state="1" edges="-114 -104 -79 -59 -30 -23 -11 5"/>
-    <route id="31" state="1" edges="-15 5"/>
-    <route id="32" state="1" edges="-5 3 27 44 65"/>
-    <route id="33" state="1" edges="-63 -38 -27 -3 11"/>
-    <route id="34" state="1" edges="-65 -44 38 63"/>
-    <route id="35" state="1" edges="-114 -104 -79 -59 -30"/>
-    <route id="36" state="1" edges="-15 11 23 30 51"/>
-    <route id="37" state="1" edges="-5 3"/>
-    <route id="38" state="1" edges="-63 -38"/>
-    <route id="39" state="1" edges="-65 -44 -27 -3 11 23 30 51 77 102"/>
-    <route id="4" state="1" edges="-65 -44 -27 -3 11 23 30 59 79 104"/>
-    <route id="40" state="1" edges="-114 -104 106 -112 -102"/>
-    <route id="41" state="1" edges="-63 -38 -27 -3 11 23 30 51"/>
-    <route id="42" state="1" edges="-15 11"/>
-    <route id="43" state="1" edges="-5 3 27"/>
-    <route id="44" state="1" edges="-65 -44 -27 -3 15"/>
-    <route id="45" state="1" edges="-114"/>
-    <route id="46" state="1" edges="-65 -44 -27 -3 11 23 30 51"/>
-    <route id="47" state="1" edges="-5 11 23 30 59 79 104 114"/>
-    <route id="48" state="1" edges="-63 -38 -27 -3 11"/>
-    <route id="49" state="1" edges="-15 3 27 38 63"/>
-    <route id="5" state="1" edges="-114 -104 106 -112"/>
-    <route id="6" state="1" edges="-15 11 23"/>
-    <route id="7" state="1" edges="-5 3 27 38 63"/>
-    <route id="8" state="1" edges="-63 -38 -27 -3"/>
-    <route id="9" state="1" edges="-65 -44 -27"/>
-    <delay number="24" begin="50" end="26" depart="0.00" time="1928.00"/>
+<snapshot type="micro" version="1.29.0" time="200.00" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/state_file.xsd">
+    <route id="0" state="1" edges="-114 -104 106 -112 -102 -77 -51"/>
+    <route id="1" state="1" edges="-15 3 27"/>
+    <route id="10" state="1" edges="-114 -104 104 114"/>
+    <route id="11" state="1" edges="-15 11"/>
+    <route id="12" state="1" edges="-5 3 27 44 65 -65"/>
+    <route id="13" state="1" edges="-63 -38 -27 -3 11 23 30 59 79 106"/>
+    <route id="14" state="1" edges="-65 -44 -27 -3 11 23 30 59 79 104 114 -114"/>
+    <route id="15" state="1" edges="-114 -104 -79 -59 59"/>
+    <route id="16" state="1" edges="-15 3 27 44"/>
+    <route id="17" state="1" edges="-5 11 23 30 59 79 -79 -59"/>
+    <route id="18" state="1" edges="-63 -38 -27 -3 11 23 30 59"/>
+    <route id="19" state="1" edges="-65 -44 44"/>
+    <route id="2" state="1" edges="-5 11 23 30"/>
+    <route id="20" state="1" edges="-114 -104 -79 -59 -30 -23 -11"/>
+    <route id="21" state="1" edges="-15 11 23 30 59 79 106 -112 -102"/>
+    <route id="22" state="1" edges="-5 15"/>
+    <route id="23" state="1" edges="-63 -38 -27 -3 11 23 30 59 79 106 -112 -102 -77 -51"/>
+    <route id="24" state="1" edges="-65 -44 -27 -3 5 -5"/>
+    <route id="25" state="1" edges="-114 -104 -79 -59 -30 -23 -11"/>
+    <route id="26" state="1" edges="-15 3 27 38 63 -63 -38"/>
+    <route id="27" state="1" edges="-5 11 23 30 59 79 104 114 -114 -104"/>
+    <route id="28" state="1" edges="-63 -38 -27 -3 11 23 30 59 79"/>
+    <route id="29" state="1" edges="-65 -44 -27 -3 11 23"/>
+    <route id="3" state="1" edges="-63 -38 -27 -3 11 23 30 59 79 104 114 -114"/>
+    <route id="30" state="1" edges="-114 -104 106"/>
+    <route id="31" state="1" edges="-15 11 23 30 59"/>
+    <route id="32" state="1" edges="-5 3 27 44 65 -65"/>
+    <route id="33" state="1" edges="-63 -38 -27 -3 15 -15"/>
+    <route id="34" state="1" edges="-65 -44 -27 -3 11 23 30 59 79"/>
+    <route id="35" state="1" edges="-114 -104"/>
+    <route id="36" state="1" edges="-15 11 23 30 59 79 104"/>
+    <route id="37" state="1" edges="-5 11 23 30 51 77 102"/>
+    <route id="38" state="1" edges="-63 -38 -27"/>
+    <route id="39" state="1" edges="-65 -44 -27 -3 15 -15"/>
+    <route id="4" state="1" edges="-65 -44 -27 -3 11 23 30 59 79 104 114 -114 -104"/>
+    <route id="40" state="1" edges="-114 -104 -79 -59 -30 -23 -11 3 27 38 63 -63 -38"/>
+    <route id="41" state="1" edges="-15 15"/>
+    <route id="42" state="1" edges="-5 11 23 30 59 79 106 -112"/>
+    <route id="43" state="1" edges="-63 -38 -27 -3 11 23 30 59 79 104 114 -114"/>
+    <route id="44" state="1" edges="-65 -44 -27 -3 11 23 30 59 79 106 -112"/>
+    <route id="45" state="1" edges="-114 -104 -79 -59 -30 -23 -11 3 27 38"/>
+    <route id="46" state="1" edges="-15 3 27 44 65 -65 -44"/>
+    <route id="47" state="1" edges="-5 11 23 30 -30 -23 -11"/>
+    <route id="48" state="1" edges="-63 -38 -27 -3 11 23 30 59 79 -79 -59"/>
+    <route id="49" state="1" edges="-65 -44 -27 -3 11 23 30 59 79 106 -112"/>
+    <route id="5" state="1" edges="-114 -104 -79 -59 -30 -23 -11 5"/>
+    <route id="6" state="1" edges="-15 11 23 30 51 77 102"/>
+    <route id="7" state="1" edges="-5 11 23 30 59 79 -79"/>
+    <route id="8" state="1" edges="-63 -38 -27 -3 3 27"/>
+    <route id="9" state="1" edges="-65 -44 44"/>
+    <delay number="29" begin="50" end="21" depart="0.00" time="1746.00" speedFactor="1.18" decel="4.50"/>
     <vType id="DEFAULT_VEHTYPE"/>
-    <vehicle id="13" depart="40.00" color="147,160,138" route="13" distance="1800.39 0" speedFactor="0.9912" state="1 40000 9 5.10 0 20.27 199000 0 0" pos="90.21 85.21 13.45" speed="13.45 13.14" angle="0.00" posLat="0.00" waitingTime="100000 0"/>
-    <vehicle id="20" depart="80.00" color="77,202,26" route="20" distance="1192.34 0" speedFactor="1.0181" state="1 80000 6 5.10 5000 19.72 199000 0 0" pos="188.60 183.60 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 1 0 5000"/>
-    <vehicle id="21" depart="80.00" color="2,48,254" route="21" distance="976.76 0" speedFactor="1.0102" state="1 80000 5 5.10 11000 34.97 199000 0 0" pos="188.60 183.60 0.00" speed="0.00 0.00" angle="0.00" posLat="0.00" waitingTime="100000 2 0 11000 92000 100000"/>
-    <vehicle id="23" depart="80.00" color="202,229,120" route="23" distance="807.7 0" speedFactor="0.8896" state="1 80000 4 5.10 0 40.85 199000 0 0" pos="147.74 142.74 11.23" speed="11.23 11.12" angle="270.00" posLat="0.00" waitingTime="100000 2 17000 28000 68000 83000"/>
-    <vehicle id="25" depart="100.00" color="63,184,219" route="25" distance="802.54 0" speedFactor="0.8726" state="1 100000 4 5.10 0 17.39 199000 0 0" pos="168.23 163.23 11.01" speed="11.01 11.37" angle="90.00" posLat="0.00" waitingTime="100000 1 56000 57000"/>
-    <vehicle id="26" depart="100.00" color="170,4,14" route="26" distance="976.76 0" speedFactor="0.9172" state="1 100000 5 5.10 0 11.17 199000 0 0" pos="129.81 124.81 12.58" speed="12.58 11.46" angle="0.00" posLat="0.00" waitingTime="100000 0"/>
-    <vehicle id="27" depart="100.00" color="239,206,82" route="27" distance="810.6 0" speedFactor="0.9488" state="1 100000 4 5.10 0 30.31 199000 0 0" pos="99.76 94.76 12.37" speed="12.37 12.26" angle="270.00" posLat="0.00" waitingTime="100000 2 12000 20000 74000 78000"/>
-    <vehicle id="28" depart="100.00" color="5,72,6" route="28" distance="814.31 0" speedFactor="1.1318" state="1 100000 4 5.10 0 38.21 199000 0 0" pos="133.00 128.00 15.62" speed="15.62 14.83" angle="270.00" posLat="0.00" waitingTime="100000 2 15000 18000 50000 65000"/>
-    <vehicle id="30" depart="120.00" color="247,65,23" route="30" distance="992.24 0" speedFactor="1.1786" state="1 120000 5 5.10 0 17.34 199000 0 0" pos="0.07 184.77 16.02" speed="16.02 15.50" angle="90.00" posLat="0.00" waitingTime="100000 0"/>
-    <vehicle id="32" depart="120.00" color="105,240,51" route="32" distance="786.98 0" speedFactor="1.0052" state="1 120000 4 5.10 0 9.05 199000 0 0" pos="182.28 177.28 13.91" speed="13.91 13.19" angle="270.00" posLat="0.00" waitingTime="100000 0"/>
-    <vehicle id="33" depart="120.00" color="242,119,76" route="33" distance="814.31 0" speedFactor="1.1718" state="1 120000 4 5.10 0 20.69 199000 0 0" pos="127.31 122.31 10.66" speed="10.66 11.07" angle="270.00" posLat="0.00" waitingTime="100000 1 16000 21000"/>
-    <vehicle id="34" depart="120.00" color="78,22,185" route="34" distance="584.51 0" speedFactor="0.9948" state="1 120000 3 5.10 0 26.03 199000 0 0" pos="137.69 132.69 13.12" speed="13.12 12.99" angle="270.00" posLat="0.00" waitingTime="100000 1 32000 43000"/>
-    <vehicle id="35" depart="140.00" color="26,120,255" route="35" distance="593.59 0" speedFactor="1.0197" state="1 140000 3 5.10 0 15.08 199000 0 0" pos="17.34 12.34 14.06" speed="14.06 13.97" angle="180.00" posLat="0.00" waitingTime="100000 1 20000 22000"/>
-    <vehicle id="36" depart="140.00" color="114,157,106" route="36" distance="588.43 0" speedFactor="0.9732" state="1 140000 3 5.10 0 6.77 199000 0 0" pos="116.06 111.06 12.66" speed="12.66 13.25" angle="270.00" posLat="0.00" waitingTime="100000 0"/>
-    <vehicle id="39" depart="140.00" color="76,56,129" route="39" distance="598.75 0" speedFactor="0.9006" state="1 140000 3 5.10 0 6.29 199000 0 0" pos="58.31 53.31 11.87" speed="11.87 11.54" angle="0.00" posLat="0.00" waitingTime="100000 0"/>
-    <vehicle id="40" depart="160.00" color="27,134,175" route="40" distance="400.18 0" speedFactor="1.0304" state="1 160000 2 5.10 0 7.63 199000 0 0" pos="44.81 39.81 13.43" speed="13.43 13.77" angle="270.00" posLat="0.00" waitingTime="100000 0"/>
-    <vehicle id="41" depart="160.00" color="220,243,244" route="41" distance="415.66 0" speedFactor="0.9571" state="1 160000 2 5.10 0 5.19 199000 0 0" pos="26.07 21.07 12.22" speed="12.22 12.78" angle="0.00" posLat="0.00" waitingTime="100000 0"/>
-    <vehicle id="42" depart="160.00" color="25,49,10" route="42" distance="198.63 0" speedFactor="1.0919" state="1 160000 1 5.10 0 13.53 199000 0 0" pos="186.78 181.78 14.06" speed="14.06 14.09" angle="270.00" posLat="0.00" waitingTime="100000 1 17000 19000"/>
-    <vehicle id="43" depart="160.00" color="41,85,224" route="43" distance="398.65 0" speedFactor="1.0378" state="1 160000 2 5.10 0 6.54 199000 0 0" pos="68.34 63.34 14.00" speed="14.00 13.24" angle="180.00" posLat="0.00" waitingTime="100000 0"/>
-    <vehicle id="44" depart="160.00" color="2,142,182" route="44" distance="200.1 0" speedFactor="1.0434" state="1 160000 1 5.10 6000 12.53 199000 0 0" pos="188.60 183.60 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 1 0 6000"/>
-    <vehicle id="46" depart="180.00" color="185,200,67" route="46" distance="200.1 0" speedFactor="0.9974" state="1 180000 1 5.10 0 3.46 199000 0 0" pos="20.36 15.36 13.33" speed="13.33 13.50" angle="90.00" posLat="0.00" waitingTime="100000 0"/>
-    <vehicle id="47" depart="180.00" color="178,221,38" route="47" distance="0 0" speedFactor="0.9005" state="1 180000 0 5.10 0 4.37 199000 0 0" pos="188.14 183.14 4.06" speed="4.06 8.48" angle="270.00" posLat="0.00" waitingTime="100000 0"/>
-    <vehicle id="48" depart="180.00" color="134,82,53" route="48" distance="193.6 0" speedFactor="0.8769" state="1 180000 0 5.10 0 3.15 199000 0 0" pos="0.68 189.28 7.00" speed="7.00 10.92" angle="88.89" posLat="0.00" waitingTime="100000 0"/>
-    <vehicle id="49" depart="180.00" color="104,71,209" route="49" distance="189.6 0" speedFactor="0.8504" state="1 180000 0 5.10 0 3.29 199000 0 0" pos="1.05 185.65 11.42" speed="11.42 11.25" angle="180.00" posLat="0.00" waitingTime="100000 0"/>
+    <vehicle id="3" depart="0.00" color="8,176,27" route="3" distance="1987.17 0" speedFactor="1.0827" state="1 0 10 5.10 0 51.48 199000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="181.27 176.27 12.22" speed="12.22 14.99" angle="0.00" posLat="0.00" waitingTime="100000 0" lcStateBase="9.00" lcState2="0 0 0 147160488 0"/>
+    <vehicle id="4" depart="0.00" color="132,83,188" route="4" distance="2178.83 0" speedFactor="1.0303" state="1 0 11 5.10 0 39.12 199000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="60.16 55.16 13.69" speed="13.69 13.38" angle="180.00" posLat="0.00" waitingTime="100000 1 43000 57000" lcStateBase="0.00" lcState2="0 0 -13077954 136898218 0"/>
+    <vehicle id="13" depart="40.00" color="59,245,123" route="13" distance="1592.44 0" speedFactor="1.1229" state="1 40000 8 5.10 0 53.09 199000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="28.57 23.57 14.38" speed="14.38 14.41" angle="0.00" posLat="0.00" waitingTime="100000 1 65000 76000" lcStateBase="9.00" lcState2="0 0 0 152587991 0"/>
+    <vehicle id="14" depart="40.00" color="186,143,163" route="14" distance="1585.83 0" speedFactor="0.9912" state="1 40000 8 5.10 14000 28.36 199000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="188.60 183.60 0.00" speed="0.00 0.00" angle="0.00" posLat="0.00" waitingTime="100000 1 0 14000" lcStateBase="9216.00" lcState2="0 0 0 26083970 0"/>
+    <vehicle id="18" depart="60.00" color="172,143,155" route="18" distance="1402.74 0" speedFactor="0.9362" state="1 60000 7 5.10 0 24.70 199000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="65.07 60.07 12.70" speed="12.70 12.06" angle="0.00" posLat="0.00" waitingTime="100000 1 64000 69000" lcStateBase="0.00" lcState2="0 0 0 126965214 0"/>
+    <vehicle id="20" depart="80.00" color="188,235,182" route="20" distance="1192.34 0" speedFactor="1.0181" state="1 80000 6 5.10 0 32.93 199000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="3.73 198.83 13.94" speed="13.94 14.00" angle="90.00" posLat="0.00" waitingTime="100000 1 65000 82000" lcStateBase="0.00" lcState2="0 0 0 139947220 0"/>
+    <vehicle id="21" depart="80.00" color="80,42,103" route="21" distance="1381.46 0" speedFactor="1.0102" state="1 80000 7 5.10 0 13.02 199000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="80.75 75.75 13.51" speed="13.51 13.52" angle="225.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 139116563 0"/>
+    <vehicle id="23" depart="80.00" color="65,150,134" route="23" distance="814.31 0" speedFactor="0.8896" state="1 80000 4 5.10 0 39.81 199000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="147.29 142.29 11.40" speed="11.40 12.15" angle="270.00" posLat="0.00" waitingTime="100000 2 19000 27000 65000 80000" lcStateBase="9.00" lcState2="0 0 0 121047808 0"/>
+    <vehicle id="24" depart="80.00" color="41,136,186" route="24" distance="797.38 0" speedFactor="0.8257" state="1 80000 4 5.10 0 33.39 199000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="172.39 167.39 11.45" speed="11.45 10.27" angle="90.00" posLat="0.00" waitingTime="100000 1 20000 40000" lcStateBase="9.00" lcState2="0 0 0 114538067 0"/>
+    <vehicle id="25" depart="100.00" color="36,156,40" route="25" distance="992.24 0" speedFactor="0.8726" state="1 100000 5 5.10 0 11.58 199000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="50.49 45.49 11.83" speed="11.83 11.57" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 118328043 0"/>
+    <vehicle id="26" depart="100.00" color="180,140,4" route="26" distance="610.50 0" speedFactor="0.9172" state="1 100000 3 5.10 0 37.19 199000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="181.99 176.99 6.28" speed="6.28 10.01" angle="180.00" posLat="0.00" waitingTime="100000 2 20000 27000 65000 79000" lcStateBase="9.00" lcState2="0 0 0 117778422 0"/>
+    <vehicle id="27" depart="100.00" color="186,117,62" route="27" distance="988.53 0" speedFactor="0.9488" state="1 100000 5 5.10 0 9.89 199000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="184.02 179.02 8.12" speed="8.12 11.74" angle="0.00" posLat="0.00" waitingTime="100000 0" lcStateBase="10240.00" lcState2="0 0 0 113792142 0"/>
+    <vehicle id="28" depart="100.00" color="49,207,54" route="28" distance="1004.01 0" speedFactor="1.1318" state="1 100000 5 5.10 0 31.44 199000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="42.23 37.23 15.63" speed="15.63 15.65" angle="270.00" posLat="0.00" waitingTime="100000 2 20000 33000 65000 67000" lcStateBase="0.00" lcState2="0 0 -13417021 156699948 0"/>
+    <vehicle id="29" depart="100.00" color="191,132,139" route="29" distance="807.70 0" speedFactor="0.9313" state="1 100000 4 5.10 0 31.69 199000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="50.57 45.57 11.77" speed="11.77 12.68" angle="270.00" posLat="0.00" waitingTime="100000 1 43000 63000" lcStateBase="0.00" lcState2="0 0 -8791262 125922418 0"/>
+    <vehicle id="32" depart="120.00" color="196,8,3" route="32" distance="597.28 0" speedFactor="1.0052" state="1 120000 3 5.10 0 28.42 199000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="91.11 86.11 13.52" speed="13.52 13.14" angle="270.00" posLat="0.00" waitingTime="100000 1 43000 60000" lcStateBase="0.00" lcState2="0 0 0 137368934 0"/>
+    <vehicle id="33" depart="120.00" color="45,180,71" route="33" distance="815.76 0" speedFactor="1.1718" state="1 120000 4 5.10 0 18.94 199000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="161.50 156.50 15.54" speed="15.54 16.23" angle="0.00" posLat="0.00" waitingTime="100000 1 18000 22000" lcStateBase="9.00" lcState2="0 8169017 -13704671 161594970 0"/>
+    <vehicle id="34" depart="120.00" color="140,43,194" route="34" distance="788.35 0" speedFactor="0.9948" state="1 120000 3 5.10 3000 20.80 199000 0 0 0 194000 9223372036854774807 194000" pos="4.91 189.51 0.00" speed="0.00 0.00" angle="352.00" posLat="0.00" waitingTime="100000 2 0 3000 42000 45000" lcStateBase="0.00" lcState2="0 0 0 0 0"/>
+    <vehicle id="36" depart="140.00" color="232,46,166" route="36" distance="388.33 0" speedFactor="0.9732" state="1 140000 2 5.10 0 28.35 199000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="23.14 18.14 13.05" speed="13.05 13.22" angle="270.00" posLat="0.00" waitingTime="100000 1 20000 39000" lcStateBase="9.00" lcState2="0 0 0 132903080 0"/>
+    <vehicle id="37" depart="140.00" color="214,114,25" route="37" distance="810.60 0" speedFactor="1.1797" state="1 140000 4 5.10 0 7.65 199000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="35.84 30.84 15.32" speed="15.32 15.38" angle="270.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 158279768 0"/>
+    <vehicle id="39" depart="140.00" color="34,131,83" route="39" distance="598.75 0" speedFactor="0.9006" state="1 140000 3 5.10 0 6.10 199000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="60.31 55.31 11.70" speed="11.70 12.06" angle="0.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 122330749 0"/>
+    <vehicle id="40" depart="160.00" color="167,110,175" route="40" distance="403.89 0" speedFactor="1.0304" state="1 160000 2 5.10 0 8.58 199000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="17.01 12.01 10.99" speed="10.99 9.04" angle="180.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 -2726235 109930185 0"/>
+    <vehicle id="42" depart="160.00" color="48,173,92" route="42" distance="400.10 0" speedFactor="1.0919" state="1 160000 2 5.10 0 4.85 199000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="122.96 117.96 14.27" speed="14.27 14.18" angle="270.00" posLat="0.00" waitingTime="100000 0" lcStateBase="9.00" lcState2="0 0 0 144824368 0"/>
+    <vehicle id="43" depart="160.00" color="236,151,139" route="43" distance="415.66 0" speedFactor="1.0378" state="1 160000 2 5.10 0 5.16 199000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="67.56 62.56 13.60" speed="13.60 13.29" angle="0.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 139487459 0"/>
+    <vehicle id="44" depart="160.00" color="236,4,132" route="44" distance="200.10 0" speedFactor="1.0434" state="1 160000 1 5.10 5000 12.53 199000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="188.60 183.60 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 1 0 5000" lcStateBase="9.00" lcState2="0 0 0 65460806 0"/>
+    <vehicle id="45" depart="180.00" color="0,126,254" route="45" distance="201.34 0" speedFactor="1.0880" state="1 180000 1 5.10 0 5.38 199000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="2.72 5.46 5.87" speed="5.87 5.37" angle="265.58" posLat="0.00" waitingTime="100000 0" lcStateBase="9.00" lcState2="0 0 0 129568731 0"/>
+    <vehicle id="46" depart="180.00" color="14,115,218" route="46" distance="210.40 0" speedFactor="0.9974" state="1 180000 1 5.10 0 3.87 199000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="4.29 20.09 13.48" speed="13.48 12.84" angle="180.00" posLat="0.00" waitingTime="100000 0" lcStateBase="9.00" lcState2="0 0 0 134792447 0"/>
+    <vehicle id="47" depart="180.00" color="93,12,73" route="47" distance="0.00 0" speedFactor="0.9005" state="1 180000 0 5.10 0 4.38 199000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="187.95 182.95 3.94" speed="3.94 7.32" angle="270.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 108750570 0"/>
+    <vehicle id="48" depart="180.00" color="123,245,47" route="48" distance="0.00 0" speedFactor="0.8769" state="1 180000 0 5.10 0 3.62 199000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="192.40 187.40 7.55" speed="7.55 11.96" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 116907576 0"/>
+    <vehicle id="49" depart="180.00" color="70,73,31" route="49" distance="0.00 0" speedFactor="0.8504" state="1 180000 0 5.10 0 3.04 199000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="193.62 188.62 10.83" speed="10.83 10.65" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="9.00" lcState2="0 0 -1958797 114943104 0"/>
     <lane id=":1_1_0">
-        <vehicles value="49"/>
+        <link to="3_0">
+            <approaching id="46" arrivalTime="198663" arrivalSpeed="13.85" departSpeed="13.85" request="1" arrivalSpeedBraking="13.85" waitingTime="0" distance="9.19"/>
+        </link>
+    </lane>
+    <lane id=":1_13_0">
+        <vehicles value="34"/>
+        <link to=":1_24_0">
+            <approaching id="34" arrivalTime="198038" arrivalSpeed="2.70" departSpeed="0.00" request="1" arrivalSpeedBraking="2.70" waitingTime="2000" distance="0.10"/>
+        </link>
+    </lane>
+    <lane id=":1_24_0">
+        <link to="11_1">
+            <approaching id="34" arrivalTime="342410" arrivalSpeed="0.00" departSpeed="0.00" request="1" arrivalSpeedBraking="0.00" waitingTime="2000" distance="14.44"/>
+        </link>
+    </lane>
+    <lane id=":10_0_0">
+        <link to="23_0">
+            <approaching id="23" arrivalTime="202355" arrivalSpeed="12.36" departSpeed="12.36" request="1" arrivalSpeedBraking="0.00" waitingTime="0" distance="53.81"/>
+        </link>
+    </lane>
+    <lane id=":10_0_1">
+        <link to="23_1">
+            <approaching id="29" arrivalTime="209665" arrivalSpeed="12.94" departSpeed="12.94" request="1" arrivalSpeedBraking="0.00" waitingTime="0" distance="150.90"/>
+        </link>
+    </lane>
+    <lane id=":10_2_0">
+        <link to="-11_0">
+            <approaching id="20" arrivalTime="198722" arrivalSpeed="14.14" departSpeed="14.14" request="1" arrivalSpeedBraking="14.14" waitingTime="0" distance="10.22"/>
+            <approaching id="25" arrivalTime="211320" arrivalSpeed="12.12" departSpeed="12.12" request="1" arrivalSpeedBraking="0.00" waitingTime="0" distance="161.44"/>
+        </link>
+    </lane>
+    <lane id=":101_0_0">
+        <link to="-102_0">
+            <approaching id="21" arrivalTime="213747" arrivalSpeed="9.94" departSpeed="9.94" request="1" arrivalSpeedBraking="0.00" waitingTime="0" distance="219.10"/>
+        </link>
+    </lane>
+    <lane id=":103_0_1">
+        <link to="-104_1">
+            <approaching id="4" arrivalTime="209324" arrivalSpeed="6.26" departSpeed="6.26" request="1" arrivalSpeedBraking="0.00" waitingTime="0" distance="154.87"/>
+            <approaching id="45" arrivalTime="198477" arrivalSpeed="6.62" departSpeed="6.62" request="1" arrivalSpeedBraking="6.62" waitingTime="0" distance="3.15"/>
+        </link>
+    </lane>
+    <lane id=":113_0_0">
+        <link to="-114_1">
+            <approaching id="3" arrivalTime="200951" arrivalSpeed="3.95" departSpeed="3.95" request="1" arrivalSpeedBraking="0.00" waitingTime="0" distance="29.22"/>
+        </link>
+    </lane>
+    <lane id=":14_0_0">
+        <link to="-15_1">
+            <approaching id="33" arrivalTime="201951" arrivalSpeed="4.28" departSpeed="4.28" request="1" arrivalSpeedBraking="0.00" waitingTime="0" distance="48.31"/>
+        </link>
+    </lane>
+    <lane id=":2_2_0">
+        <link to="-3_0">
+            <approaching id="43" arrivalTime="207417" arrivalSpeed="14.42" departSpeed="14.42" request="1" arrivalSpeedBraking="0.00" waitingTime="0" distance="135.75"/>
+        </link>
+    </lane>
+    <lane id=":22_0_0">
+        <link to="30_0">
+            <approaching id="36" arrivalTime="212056" arrivalSpeed="13.52" departSpeed="13.52" request="1" arrivalSpeedBraking="0.00" waitingTime="0" distance="190.01"/>
+            <approaching id="42" arrivalTime="204027" arrivalSpeed="15.17" departSpeed="15.17" request="1" arrivalSpeedBraking="0.00" waitingTime="0" distance="91.41"/>
+        </link>
+    </lane>
+    <lane id=":22_0_1">
+        <link to="30_1">
+            <approaching id="28" arrivalTime="209037" arrivalSpeed="15.72" departSpeed="15.72" request="1" arrivalSpeedBraking="0.00" waitingTime="0" distance="173.50"/>
+        </link>
+    </lane>
+    <lane id=":37_0_1">
+        <link to="63_1">
+            <approaching id="26" arrivalTime="200088" arrivalSpeed="5.58" departSpeed="5.58" request="1" arrivalSpeedBraking="0.00" waitingTime="0" distance="15.23"/>
+        </link>
     </lane>
     <lane id=":37_2_0">
-        <vehicles value="48"/>
+        <link to="-38_0">
+            <approaching id="48" arrivalTime="201074" arrivalSpeed="7.86" departSpeed="7.86" request="1" arrivalSpeedBraking="0.00" waitingTime="0" distance="26.81"/>
+        </link>
+    </lane>
+    <lane id=":4_0_0">
+        <link to="-5_1">
+            <approaching id="24" arrivalTime="201599" arrivalSpeed="3.01" departSpeed="3.01" request="1" arrivalSpeedBraking="0.00" waitingTime="0" distance="33.33"/>
+        </link>
+    </lane>
+    <lane id=":43_0_0">
+        <link to="65_0">
+            <approaching id="32" arrivalTime="206030" arrivalSpeed="13.96" departSpeed="13.96" request="1" arrivalSpeedBraking="0.00" waitingTime="0" distance="112.11"/>
+        </link>
+    </lane>
+    <lane id=":43_2_1">
+        <link to="-44_1">
+            <approaching id="49" arrivalTime="199465" arrivalSpeed="11.81" departSpeed="11.81" request="1" arrivalSpeedBraking="9.49" waitingTime="0" distance="17.30"/>
+        </link>
+    </lane>
+    <lane id=":50_0_0">
+        <link to="77_0">
+            <approaching id="37" arrivalTime="208324" arrivalSpeed="16.39" departSpeed="16.39" request="1" arrivalSpeedBraking="0.00" waitingTime="0" distance="169.17"/>
+        </link>
+    </lane>
+    <lane id=":58_0_1">
+        <link to="-59_1">
+            <approaching id="40" arrivalTime="213754" arrivalSpeed="11.66" departSpeed="11.66" request="1" arrivalSpeedBraking="0.00" waitingTime="0" distance="183.68"/>
+        </link>
+    </lane>
+    <lane id="-104_1">
+        <vehicles value="45"/>
     </lane>
     <lane id="-11_0">
         <vehicles value="20"/>
     </lane>
-    <lane id="-23_1">
-        <vehicles value="30"/>
+    <lane id="-112_0">
+        <vehicles value="21"/>
     </lane>
-    <lane id="-27_0">
-        <vehicles value="41"/>
+    <lane id="-114_1">
+        <vehicles value="4"/>
     </lane>
-    <lane id="-3_1">
-        <vehicles value="39"/>
-    </lane>
-    <lane id="-30_0">
+    <lane id="-23_0">
         <vehicles value="25"/>
     </lane>
+    <lane id="-27_0">
+        <vehicles value="43"/>
+    </lane>
+    <lane id="-3_0">
+        <vehicles value="39"/>
+    </lane>
     <lane id="-44_1">
-        <vehicles value="46 44"/>
+        <vehicles value="44"/>
     </lane>
     <lane id="-5_0">
         <vehicles value="47"/>
     </lane>
-    <lane id="-59_1">
-        <vehicles value="35"/>
+    <lane id="-63_0">
+        <vehicles value="48"/>
     </lane>
-    <lane id="102_0">
-        <vehicles value="13"/>
+    <lane id="-65_1">
+        <vehicles value="49"/>
     </lane>
-    <lane id="106_0">
+    <lane id="-79_1">
         <vehicles value="40"/>
     </lane>
     <lane id="11_0">
-        <vehicles value="28 42"/>
+        <vehicles value="23"/>
     </lane>
     <lane id="11_1">
-        <vehicles value="33 23"/>
+        <vehicles value="29"/>
     </lane>
-    <lane id="27_1">
-        <vehicles value="43"/>
+    <lane id="114_1">
+        <vehicles value="3"/>
     </lane>
-    <lane id="30_0">
-        <vehicles value="36"/>
+    <lane id="15_1">
+        <vehicles value="33"/>
     </lane>
-    <lane id="51_0">
-        <vehicles value="27"/>
+    <lane id="23_0">
+        <vehicles value="36 42"/>
     </lane>
-    <lane id="63_0">
-        <vehicles value="34"/>
+    <lane id="23_1">
+        <vehicles value="28"/>
     </lane>
-    <lane id="65_0">
-        <vehicles value="32"/>
+    <lane id="3_0">
+        <vehicles value="46"/>
     </lane>
-    <lane id="79_0">
-        <vehicles value="21"/>
-    </lane>
-    <lane id="79_1">
+    <lane id="38_1">
         <vehicles value="26"/>
     </lane>
-    <tlLogic id="1" programID="0" phase="0" duration="17000"/>
-    <tlLogic id="26" programID="0" phase="0" duration="14000"/>
-    <tlLogic id="29" programID="0" phase="0" duration="12000"/>
-    <tlLogic id="78" programID="0" phase="1" duration="3000"/>
+    <lane id="44_0">
+        <vehicles value="32"/>
+    </lane>
+    <lane id="5_1">
+        <vehicles value="24"/>
+    </lane>
+    <lane id="51_0">
+        <vehicles value="37"/>
+    </lane>
+    <lane id="59_0">
+        <vehicles value="18"/>
+    </lane>
+    <lane id="79_0">
+        <vehicles value="14"/>
+    </lane>
+    <lane id="79_1">
+        <vehicles value="13 27"/>
+    </lane>
+    <tlLogic id="1" programID="0" phase="1" duration="1000" until="202000" cycleTime="20000" active="1"/>
+    <tlLogic id="26" programID="0" phase="1" duration="1000" until="202000" cycleTime="20000" active="1"/>
+    <tlLogic id="29" programID="0" phase="1" duration="1000" until="202000" cycleTime="20000" active="1"/>
+    <tlLogic id="78" programID="0" phase="1" duration="1000" until="202000" cycleTime="20000" active="1"/>
 </snapshot>

@@ -1,7 +1,7 @@
 import random
-import traci
+import libsumo as traci
 
-from facade.structures import NodeData
+from facade.structures import RouteData
 
 
 class TransportGenerator:
@@ -17,28 +17,25 @@ class TransportGenerator:
         self.__edges = edges
         self.__part_of_path = part_of_path
 
-    def generate_transport(self, last_target_nodes_data: list[NodeData]) -> None:
-        for last_target_node_data in last_target_nodes_data:
-            routes_ids = last_target_node_data.last_routes_ids
-            paths = last_target_node_data.last_paths
-            for i in range(len(paths)):
-                traci.route.add(routes_ids[i], paths[i])
-                traci.vehicle.add(routes_ids[i], routes_ids[i])
-                traci.vehicle.setColor(routes_ids[i], self.__generate_color())
-                self.__vehicles_data[str(routes_ids[i])] = last_target_node_data.path_length_meters[-1]
+    def generate_transport(self, routes: list[RouteData]) -> None:
+        for route in routes:
+            traci.route.add(route.route_id, route.path)
+            traci.vehicle.add(route.route_id, route.route_id)
+            traci.vehicle.setColor(route.route_id, self.__generate_color())
+            self.__vehicles_data[route.route_id] = route.length_meters
 
     def clean_vehicles_data(self) -> None:
         for arrived_vehicle_id in traci.simulation.getArrivedIDList():
             self.__vehicles_data.pop(arrived_vehicle_id, None)
 
     @staticmethod
-    def __generate_color() -> (int, int, int):
+    def __generate_color() -> tuple:
         r = random.randint(0, 255)
         g = random.randint(0, 255)
         b = random.randint(0, 255)
         return r, g, b
 
-    def get_vehicles_data(self) -> dict[str, int]:
+    def get_vehicles_data(self) -> dict[str, float]:
         return self.__vehicles_data
 
     def generate_schedule_for_poisson_flow(self, start_time: int, duration: int) -> dict[int, list[str]]:

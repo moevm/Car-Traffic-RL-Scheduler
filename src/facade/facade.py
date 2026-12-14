@@ -2,7 +2,7 @@ import json
 from typing import Callable
 
 import numpy as np
-import traci
+import libsumo as traci
 import os
 from sb3_contrib import RecurrentPPO
 from triton.language import dtype
@@ -14,6 +14,7 @@ from facade.environment.traffic_lights_dynamic_env import TrafficLightsDynamicEn
 from facade.generation.route_generator import RouteGenerator
 from facade.generation.transport_generator import TransportGenerator
 from facade.logger.logger import *
+from facade.logger.route_logger import RouteLogger
 from facade.net import Net
 from facade.structures import SimulationParams
 from stable_baselines3.common.vec_env import SubprocVecEnv, VecNormalize, DummyVecEnv
@@ -36,11 +37,8 @@ class TrafficScheduler:
                          self.__simulation_params.poisson_generators_edges,
                          self.__simulation_params.CPU_SCALE,
                          )
-        self.__net.parallel_make_restore_path_matrix()
-        self.__net.parallel_find_way_back()
-        self.__net.parallel_find_routes()
+        self.__net.parallel_find_edge_routes()
         self.__route_generator = RouteGenerator(self.__net)
-        self.__last_target_nodes_data = []
         self.__eval_duration: int
         self.__transport_generator = TransportGenerator(self.__simulation_params.intensities,
                                                         self.__simulation_params.poisson_generators_edges,
@@ -77,12 +75,12 @@ class TrafficScheduler:
         while self.__step < self.__simulation_params.ITERATIONS * self.__simulation_params.INIT_DELAY:
             self.__transport_generator.clean_vehicles_data()
             if self.__step % self.__simulation_params.INIT_DELAY == 0:
-                self.__route_generator.make_routes()
-                self.__last_target_nodes_data = self.__route_generator.get_last_target_nodes_data()
-                self.__transport_generator.generate_transport(self.__last_target_nodes_data)
+                routes = self.__route_generator.make_routes()
+                self.__transport_generator.generate_transport(routes)
             self.__step += 1
             traci.simulationStep()
-        self.__route_generator.print_all_routes_data_info()
+
+        RouteLogger().print_routes_data_info(Message.routes_data, self.__route_generator.get_destination_counts())
         self.__traffic_logger.print_info(Message.stabilization_of_initial_traffic)
         while self.__step < self.__simulation_params.DURATION:
             self.__transport_generator.clean_vehicles_data()
@@ -309,9 +307,8 @@ class TrafficScheduler:
                 traci.simulationStep()
                 self.__step += 1
                 if self.__step in schedule:
-                    self.__route_generator.make_routes(schedule[self.__step])
-                    last_target_nodes_data = self.__route_generator.get_last_target_nodes_data()
-                    self.__transport_generator.generate_transport(last_target_nodes_data)
+                    routes = self.__route_generator.make_routes(schedule[self.__step])
+                    self.__transport_generator.generate_transport(routes)
                 self.__transport_generator.clean_vehicles_data()
             traci.close()
             self.__save_statistics(default_agent_statistics)

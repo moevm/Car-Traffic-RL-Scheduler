@@ -34,12 +34,13 @@ def generate_poisson_generators(part_generators: float, net: Net) -> list:
     n_generators = int(part_generators * len(remain_edges))
     network_logger.init_progress_bar(Message.search_for_valid_edges, n_generators)
     for i, edge in enumerate(remain_edges):
+        if len(possible_edges) >= n_generators:
+            break
+
         to_node = sumolib_net.getEdge(edge).getToNode().getID()
         if len(sumolib_net.getNode(to_node).getOutgoing()) > 1:
             possible_edges.append(edge)
             network_logger.step_progress_bar()
-        if len(possible_edges) == n_generators:
-            break
     network_logger.destroy_progress_bar()
     if n_generators > len(possible_edges):
         print(
